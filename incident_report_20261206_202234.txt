@@ -1,0 +1,9 @@
+LEGACY BANK - SECURITY INCIDENT REPORT (transaction log integrity)
+Detected at      : 2026-12-06 20:22:34
+Log file         : D:\A coventry yr3\Year 3 Semester 1 cov\Cryptography uni yr3\cw ms3&4\code\server_files\transaction_log.jsonl
+Findings:
+  - Entry #2: content does not match its stored hash (entry was modified)
+NIS2 Article 23 reporting deadlines (from detection):
+  Early warning to CSIRT/authority : within 24 hours  -> by 2026-12-07 20:22
+  Incident notification            : within 72 hours  -> by 2026-12-09 20:22
+  Final report                     : within one month of the incident notification
